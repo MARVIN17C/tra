@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+}
+body{
+    background-color: palegoldenrod;
+    padding: 20px;
+    margin: 20px;
+    border: 10px;
+    border-style: double;
+    border-color: tomato;
+    border-left-color: rgb(51, 6, 6);
+    border-right-color: rgb(48, 11, 11);
+}
+h1{
+    background-color: yellowgreen;
+    border: 10px;
+    border-style: solid;
+    padding-top: 20px;
+    padding-bottom: 30px;
+    padding-left: 80px;
+    padding-right: 30px;
+    margin: 20px;
+    border-radius: 30px;
+}
+p{
+    background-color: palegreen;
+    margin: 20px;
+    padding: 15px;
+    border: 10px;
+    border-style:double;
+    border-color: rgb(52, 94, 95);
+    border-radius: 50px;
+}
